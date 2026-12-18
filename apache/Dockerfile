@@ -1,4 +1,4 @@
-FROM php:8.4.28-apache
+FROM php:8.4.29-apache
 
 # MySQL deps
 RUN docker-php-ext-install pdo_mysql
